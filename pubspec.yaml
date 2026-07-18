@@ -1,0 +1,65 @@
+name: hotel_management_app
+description: "StayAI - AI-powered Hostel & Room Rental Ecosystem"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.2
+
+  # Network
+  http: ^1.2.2
+  connectivity_plus: ^6.0.5
+
+  # Local Storage
+  shared_preferences: ^2.3.2
+
+  # UI Components
+  cached_network_image: ^3.4.1
+  lottie: ^3.1.2
+  shimmer: ^3.0.0
+  smooth_page_indicator: ^1.2.0+3
+  fl_chart: ^0.69.0
+  flutter_rating_bar: ^4.0.1
+
+  # Media
+  image_picker: ^1.1.2
+
+  # Utils
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  equatable: ^2.0.5
+  dartz: ^0.10.1
+  logger: ^2.4.0
+  pinput: ^5.0.0
+  flutter_animate: ^4.5.0
+  animated_text_kit: ^4.2.2
+  cupertino_icons: ^1.0.8
+  font_awesome_flutter: ^10.7.0
+  percent_indicator: ^4.2.3
+  flutter_staggered_grid_view: ^0.7.0
+  card_swiper: ^3.0.1
+  table_calendar: ^3.1.2
+  flutter_slidable: ^3.1.1
+  step_progress_indicator: ^1.0.2
+  qr_flutter: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/fonts/
